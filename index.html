@@ -1,81 +1,32 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
-  <meta name="referrer" content="no-referrer" />
-  <title>联系我</title>
+  <title>Contact Me</title>
   <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      background: #f9f9f9;
-      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
-      color: #333;
-      line-height: 1.6;
-    }
-    .header {
-      padding: 24px 20px 16px;
-      text-align: center;
-    }
-    .header h1 {
-      font-size: 20px;
-      font-weight: 600;
-      margin-bottom: 8px;
-    }
-    .header p {
-      font-size: 14px;
-      color: #888;
-    }
-    .container {
-      max-width: 360px;
-      margin: 0 auto;
-      padding: 0 20px 30px;
-    }
-    .card {
-      background: white;
-      border-radius: 16px;
-      padding: 20px;
-      margin-bottom: 20px;
-      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
-    }
-    .label {
-      font-size: 16px;
-      font-weight: 600;
-      margin-bottom: 12px;
-      text-align: center;
-    }
-    .qrcode {
-      width: 100%;
-      max-width: 260px;
-      height: auto;
-      display: block;
-      margin: 0 auto;
-      border: 1px solid #eee;
-      border-radius: 12px;
-    }
-    .tip {
-      text-align: center;
-      font-size: 13px;
-      color: #999;
-      margin-top: 10px;
-    }
+    body { margin:0; padding:20px; background:#f9f9f9; font-family:sans-serif; }
+    .card { background:white; border-radius:12px; padding:20px; margin:15px 0; text-align:center; }
+    .label { font-weight:bold; margin-bottom:10px; }
+    .qrcode { width:80%; max-width:260px; }
+    .tip { text-align:center; color:#888; font-size:14px; margin-top:20px; }
   </style>
 </head>
 <body>
-  <div class="header">
-    <h1>请选择联系方式</h1>
-    <p>长按二维码识别添加</p>
+  <h2 style="text-align:center">Please choose your contact method</h2>
+  
+  <!-- WhatsApp first -->
+  <div class="card">
+    <div class="label">💬 WhatsApp (International)</div>
+    <img src="https://i.postimg.cc/PfQPg65B/qrcode1-png.jpg" class="qrcode" alt="WhatsApp">
   </div>
-  <div class="container">
-    <div class="card">
-      <div class="label">📱 微信（中国）</div>
-      <img src="https://i.postimg.cc/L43ncys5/qrcode2-png.jpg" alt="微信二维码" class="qrcode">
-    </div>
-    <div class="card">
-      <div class="label">💬 WhatsApp（国际）</div>
-      <img src="https://i.postimg.cc/PfQPg65B/qrcode1-png.jpg" alt="WhatsApp二维码" class="qrcode">
-    </div>
-    <div class="tip">提示：识别后请确认账号信息</div>
+  
+  <!-- WeChat second -->
+  <div class="card">
+    <div class="label">📱 WeChat (China)</div>
+    <img src="https://i.postimg.cc/L43ncys5/qrcode2-png.jpg" class="qrcode" alt="WeChat">
   </div>
+  
+  <div class="tip">Tip: Press and hold QR code to scan</div>
 </body>
 </html>
